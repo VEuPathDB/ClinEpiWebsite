@@ -2,7 +2,7 @@
 # yarn lockfile v1
 
 
-"@veupathdb/clinepi-site@1.5.42":
-  version "1.5.42"
-  resolved "https://registry.yarnpkg.com/@veupathdb/clinepi-site/-/clinepi-site-1.5.42.tgz#0ab521efca38478f942b1a54a64bf27cb7069614"
-  integrity sha512-+tanMquBRzGWKVLaR9niM6Jg1xlSVSZILg4+YHqarqGAjnyl69puIwVwi+tIYGuLpmg/2UYmU0/R+O6LcpFnVw==
+"@veupathdb/clinepi-site@1.5.44":
+  version "1.5.44"
+  resolved "https://registry.yarnpkg.com/@veupathdb/clinepi-site/-/clinepi-site-1.5.44.tgz#3688da9bb2c4a0109cb19f83dd9594182f523118"
+  integrity sha512-Vrhk0amrgBsDIRDa+l6rSYLT1GgIaH4nfQ0yFiX2GFWRr6vTdfHwQpRDhFb6metYsiaMys7OovT3HWRdrEmkXQ==
