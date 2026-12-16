@@ -24,7 +24,6 @@ user_datasets_uploadTypes_env_map:
 user_datasets_workspace:
   enabled: "true"
   community: "true"
-  uploadTypes: "{{ user_datasets_uploadTypes_env_map[hostname_prefix] | default(user_datasets_uploadTypes_env_map['default']) }}"
 
 modelconfig_oauthUrl: https://auth.veupathdb.org
 modelconfig_authenticationMethod: oauth2
