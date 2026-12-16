@@ -17,9 +17,14 @@ eda:
   example_analyses_author: 222087130,1926010,295652793,220902410,854899613
   single_app_mode: pass
 
+user_datasets_uploadTypes_env_map:
+  w: "isasimple"
+  default: "isasimple,stf"
+
 user_datasets_workspace:
   enabled: "true"
   community: "true"
+  uploadTypes: "{{ user_datasets_uploadTypes_env_map[hostname_prefix] | default(user_datasets_uploadTypes_env_map['default']) }}"
 
 modelconfig_oauthUrl: https://auth.veupathdb.org
 modelconfig_authenticationMethod: oauth2
